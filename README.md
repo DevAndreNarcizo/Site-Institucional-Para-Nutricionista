@@ -310,7 +310,7 @@ Contribuições são bem-vindas! Para mudanças importantes:
 **Rayssa Narcizo**
 
 - 📱 WhatsApp: [(62) 98458-6610](https://wa.me/5562984586610)
-- 📧 Email: <contato@rayssanarcizo.com.br>
+- 📧 Email: <nutrirayssanarcizo@gmail.com>
 - 📸 Instagram: [@rayssanarcizo.nutri](https://instagram.com/rayssanarcizo.nutri)
 
 ### Desenvolvedor
@@ -319,7 +319,7 @@ Contribuições são bem-vindas! Para mudanças importantes:
 
 - 🌐 Portfolio: [dev-andrenarcizo.netlify.app](https://dev-andrenarcizo.netlify.app)
 - 💼 GitHub: [@DevAndreNarcizo](https://github.com/DevAndreNarcizo)
-- 📧 Email: <contato@andrenarcizo.dev>
+- 📧 Email: <dev.andrenarcizo@gmail.com>
 
 ---
 
