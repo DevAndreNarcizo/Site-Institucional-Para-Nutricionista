@@ -1,175 +1,350 @@
-# Site Institucional - Nutricionista Rayssa Narcizo
+# 🌿 Site Profissional para Nutricionistas
 
-Site profissional de alta conversão desenvolvido para a nutricionista Rayssa Narcizo, especializada em nutrição clínica, esportiva e emagrecimento saudável.
+<div align="center">
 
-## 🚀 Tecnologias Utilizadas
+![Logo RN Nutricionista](public/logo.png)
 
-- **React 18** - Biblioteca JavaScript para construção de interfaces
-- **TypeScript** - Superset JavaScript com tipagem estática
-- **Vite** - Build tool moderna e rápida
-- **Tailwind CSS 3** - Framework CSS utility-first
-- **Framer Motion** - Biblioteca de animações para React
-- **Lucide React** - Ícones modernos e consistentes
+**Site institucional de alta conversão desenvolvido para nutricionistas**
 
-## ✨ Características
+[![Deploy on Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/DevAndreNarcizo/Site-Profissional-Para-Nutricionistas)
+[![License](https://img.shields.io/badge/license-Proprietary-blue.svg)](LICENSE)
+[![React](https://img.shields.io/badge/React-19.2.0-61dafb.svg)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-3178c6.svg)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-7.2.4-646cff.svg)](https://vitejs.dev/)
 
-### Design Premium
+[Demo ao Vivo](#) · [Reportar Bug](https://github.com/DevAndreNarcizo/Site-Profissional-Para-Nutricionistas/issues) · [Solicitar Feature](https://github.com/DevAndreNarcizo/Site-Profissional-Para-Nutricionistas/issues)
 
-- Interface moderna e profissional
-- Paleta de cores verde (saúde e bem-estar)
-- Tipografia customizada (Inter + Poppins)
-- Animações suaves e micro-interações
-- Totalmente responsivo (mobile-first)
+</div>
 
-### Seções Estratégicas
+---
 
-1. **Hero** - Proposta de valor clara com CTA destacado
-2. **Diferenciais** - 4 pilares da metodologia única
-3. **Serviços** - Cards interativos com especialidades
-4. **Sobre** - Narrativa humanizada + credenciais
-5. **Depoimentos** - Carrossel de transformações reais
-6. **Blog** - Grid de conteúdo educacional
-7. **FAQ** - Accordion para dúvidas frequentes
-8. **CTA Final** - Formulário de contato com validação
-9. **Footer** - Informações completas de contato
+## 📋 Sobre o Projeto
 
-### Funcionalidades
+Site profissional desenvolvido especificamente para **Rayssa Narcizo**, nutricionista especializada em nutrição clínica, esportiva e emagrecimento saudável. O projeto foi construído com foco em **conversão**, **performance** e **experiência do usuário**.
 
-- ✅ Botão flutuante do WhatsApp com mensagem pré-preenchida
-- ✅ Formulário de contato com validação
-- ✅ Carrossel de depoimentos com navegação
-- ✅ FAQ com accordion animado
-- ✅ Scroll suave entre seções
-- ✅ Animações de entrada (Framer Motion)
-- ✅ Hover effects em cards e botões
-- ✅ SEO otimizado (meta tags, Open Graph)
+### ✨ Destaques
 
-## 📦 Instalação
+- 🎨 **Design Premium** - Interface moderna com animações suaves
+- 📱 **100% Responsivo** - Perfeito em qualquer dispositivo
+- ⚡ **Performance Otimizada** - Bundle de 117 KB (gzipped)
+- 🚀 **Deploy Rápido** - Pronto para Vercel/Netlify
+- 💬 **Integração WhatsApp** - Formulário com redirecionamento direto
+- 🎯 **SEO Otimizado** - Meta tags e Open Graph configurados
+
+---
+
+## 🛠️ Stack Tecnológica
+
+### Core
+
+- **[React 19.2.0](https://react.dev/)** - Biblioteca JavaScript para interfaces
+- **[TypeScript 5.9.3](https://www.typescriptlang.org/)** - Tipagem estática
+- **[Vite 7.2.4](https://vitejs.dev/)** - Build tool ultra-rápida
+
+### Styling & UI
+
+- **[Tailwind CSS 3.4.19](https://tailwindcss.com/)** - Framework CSS utility-first
+- **[Framer Motion 12.25.0](https://www.framer.com/motion/)** - Animações fluidas
+- **[Lucide React 0.562.0](https://lucide.dev/)** - Ícones modernos
+
+### Ferramentas de Desenvolvimento
+
+- **ESLint** - Linting de código
+- **PostCSS** - Processamento de CSS
+- **Autoprefixer** - Compatibilidade cross-browser
+
+---
+
+## 🎯 Funcionalidades
+
+### 🏠 Seções do Site
+
+| Seção | Descrição |
+|-------|-----------|
+| **Hero** | Proposta de valor clara + CTA destacado |
+| **Diferenciais** | 4 pilares da metodologia única |
+| **Serviços** | Cards interativos com especialidades |
+| **Sobre** | Narrativa humanizada + credenciais (CRN) |
+| **Depoimentos** | Carrossel de transformações reais |
+| **Blog** | Grid de conteúdo educacional do Instagram |
+| **FAQ** | Accordion para dúvidas frequentes |
+| **Contato** | Formulário integrado com WhatsApp |
+| **Footer** | Informações completas + redes sociais |
+
+### 💡 Recursos Técnicos
+
+- ✅ **Navbar Sticky** - Navegação fixa com efeito blur
+- ✅ **Smooth Scroll** - Rolagem suave entre seções
+- ✅ **WhatsApp Integration** - Mensagem pré-formatada
+- ✅ **Form Validation** - Validação HTML5 nativa
+- ✅ **Lazy Loading** - Carregamento otimizado de imagens
+- ✅ **Code Splitting** - Bundle dividido por vendor
+- ✅ **Mobile Menu** - Menu hambúrguer responsivo
+- ✅ **Animations** - Micro-interações com Framer Motion
+
+---
+
+## 🚀 Início Rápido
+
+### Pré-requisitos
+
+- Node.js 18+
+- npm ou yarn
+
+### Instalação
 
 ```bash
-# Instalar dependências
+# Clone o repositório
+git clone https://github.com/DevAndreNarcizo/Site-Profissional-Para-Nutricionistas.git
+
+# Entre na pasta
+cd Site-Profissional-Para-Nutricionistas
+
+# Instale as dependências
 npm install
 
-# Iniciar servidor de desenvolvimento
+# Inicie o servidor de desenvolvimento
 npm run dev
-
-# Build para produção
-npm run build
-
-# Preview do build de produção
-npm run preview
 ```
+
+O site estará disponível em `http://localhost:5173`
+
+### Scripts Disponíveis
+
+```bash
+npm run dev      # Servidor de desenvolvimento
+npm run build    # Build de produção
+npm run preview  # Preview do build
+npm run lint     # Verificar código
+```
+
+---
+
+## 📁 Estrutura do Projeto
+
+```
+Site-Profissional-Para-Nutricionistas/
+├── public/
+│   ├── blog/                    # Imagens dos posts (6 arquivos)
+│   ├── depoimentos/             # Fotos de depoimentos (3 arquivos)
+│   ├── logo.png                 # Logo personalizada RN
+│   └── rayssa-profile.jpg       # Foto de perfil profissional
+├── src/
+│   ├── components/              # Componentes React
+│   │   ├── Navbar.tsx          # Navegação fixa
+│   │   ├── Hero.tsx            # Seção principal
+│   │   ├── Diferenciais.tsx    # Cards de diferenciais
+│   │   ├── Servicos.tsx        # Grid de serviços
+│   │   ├── Sobre.tsx           # Sobre a nutricionista
+│   │   ├── Depoimentos.tsx     # Carrossel de depoimentos
+│   │   ├── Blog.tsx            # Grid de posts
+│   │   ├── FAQ.tsx             # Perguntas frequentes
+│   │   ├── CTAFinal.tsx        # Formulário de contato
+│   │   ├── Footer.tsx          # Rodapé completo
+│   │   └── WhatsAppButton.tsx  # Botão flutuante
+│   ├── hooks/
+│   │   └── useWhatsAppForm.ts  # Hook do formulário
+│   ├── data/
+│   │   └── content.ts          # Conteúdo centralizado
+│   ├── App.tsx                 # Componente raiz
+│   ├── main.tsx               # Entry point
+│   └── index.css              # Estilos globais
+├── vercel.json                # Configuração Vercel
+├── vite.config.ts            # Configuração Vite
+├── tailwind.config.js        # Configuração Tailwind
+└── package.json              # Dependências
+```
+
+---
 
 ## 🎨 Personalização
 
-### Informações da Nutricionista
+### 1. Informações da Nutricionista
 
-Todas as informações personalizadas estão centralizadas em `src/data/content.ts`:
+Edite o arquivo `src/data/content.ts`:
 
-- Nome e credenciais (CRN)
-- Especialidades
-- Contatos (WhatsApp, Instagram, Email)
-- Depoimentos de pacientes
-- Artigos do blog
-- Perguntas frequentes
-- Horário de atendimento
-
-### Cores
-
-As cores podem ser customizadas em `tailwind.config.js`:
-
-```javascript
-colors: {
-  primary: { /* Verde - Saúde */ },
-  accent: { /* Laranja - Destaque */ }
+```typescript
+export const siteData = {
+  profissional: {
+    nome: "Seu Nome",
+    titulo: "Nutricionista Clínica",
+    crn: "CRN X/XXXXX",
+    whatsapp: "5562999999999",
+    // ...
+  }
 }
 ```
 
-### Imagens
+### 2. Cores do Site
 
-- Foto de perfil: `/public/rayssa-profile.jpg`
-- Adicione mais imagens em `/public/images/`
+Edite `tailwind.config.js`:
 
-## 📱 Responsividade
-
-O site é totalmente responsivo com breakpoints:
-
-- Mobile: < 768px
-- Tablet: 768px - 1024px
-- Desktop: > 1024px
-
-## 🔧 Estrutura do Projeto
-
+```javascript
+colors: {
+  primary: {
+    50: '#f0fdf4',
+    // ... suas cores
+  }
+}
 ```
-src/
-├── components/          # Componentes React
-│   ├── Hero.tsx        # Seção principal
-│   ├── Diferenciais.tsx
-│   ├── Servicos.tsx
-│   ├── Sobre.tsx
-│   ├── Depoimentos.tsx
-│   ├── Blog.tsx
-│   ├── FAQ.tsx
-│   ├── CTAFinal.tsx
-│   ├── Footer.tsx
-│   └── WhatsAppButton.tsx
-├── data/
-│   └── content.ts      # Conteúdo centralizado
-├── App.tsx             # Componente principal
-├── main.tsx           # Entry point
-└── index.css          # Estilos globais + Tailwind
 
-public/
-└── rayssa-profile.jpg  # Foto profissional
-```
+### 3. Logo
+
+Substitua `/public/logo.png` pela sua logo (recomendado: 512x512px, PNG transparente)
+
+### 4. Imagens
+
+- **Foto de perfil**: `/public/rayssa-profile.jpg`
+- **Posts do blog**: `/public/blog/`
+- **Depoimentos**: `/public/depoimentos/`
+
+---
 
 ## 🌐 Deploy
 
-### Netlify (Recomendado)
+### Vercel (Recomendado)
+
+#### Opção 1: Via CLI
+
+```bash
+# Instalar Vercel CLI
+npm i -g vercel
+
+# Login
+vercel login
+
+# Deploy
+vercel --prod
+```
+
+#### Opção 2: Via GitHub
+
+1. Conecte seu repositório na [Vercel](https://vercel.com)
+2. Importe o projeto
+3. Deploy automático!
+
+### Netlify
 
 ```bash
 # Build
 npm run build
 
-# Deploy pasta dist/
+# Arraste a pasta dist/ para Netlify
 ```
-
-### Vercel
-
-```bash
-# Conectar repositório GitHub
-# Deploy automático
-```
-
-## 📊 Performance
-
-- ⚡ Carregamento rápido com Vite
-- 🎯 Code splitting automático
-- 🖼️ Lazy loading de imagens
-- 📦 Bundle otimizado para produção
-
-## 🎯 SEO
-
-- Meta tags otimizadas
-- Open Graph para redes sociais
-- Structured data ready
-- Sitemap-ready
-- Semantic HTML5
-
-## 📞 Contato
-
-**Rayssa Narcizo**
-
-- WhatsApp: (62) 98458-6610
-- Instagram: [@nutrirayssanarcizo](https://www.instagram.com/nutrirayssanarcizo/)
-- Email: <contato@rayssanarcizo.com.br>
 
 ---
 
-## 👨‍💻 Desenvolvimento
+## 📊 Performance
 
-Desenvolvido por [André Narcizo](https://dev-andrenarcizo.netlify.app)
+### Métricas de Build
+
+```
+Bundle Size (gzipped):
+├── CSS:    4.66 KB
+├── Icons:  2.75 KB
+├── React:  4.03 KB
+├── Motion: 39.20 KB
+└── App:    66.69 KB
+─────────────────────
+Total:      117.33 KB
+```
+
+### Otimizações Implementadas
+
+- ✅ Code splitting por vendor
+- ✅ Tree shaking automático
+- ✅ Minificação de assets
+- ✅ Lazy loading de componentes
+- ✅ Imagens otimizadas
+
+---
+
+## 🔍 SEO
+
+### Meta Tags Configuradas
+
+- ✅ Title e Description otimizados
+- ✅ Open Graph para redes sociais
+- ✅ Twitter Cards
+- ✅ Canonical URLs
+- ✅ Structured Data ready
+- ✅ Semantic HTML5
+
+### Lighthouse Score (Target)
+
+- 🟢 Performance: 95+
+- 🟢 Accessibility: 100
+- 🟢 Best Practices: 100
+- 🟢 SEO: 100
+
+---
+
+## 📱 Responsividade
+
+### Breakpoints
+
+| Device | Width | Comportamento |
+|--------|-------|---------------|
+| Mobile | < 768px | Menu hambúrguer, layout vertical |
+| Tablet | 768px - 1024px | Grid 2 colunas |
+| Desktop | > 1024px | Grid 3 colunas, navbar completa |
+
+---
+
+## 🤝 Contribuindo
+
+Contribuições são bem-vindas! Para mudanças importantes:
+
+1. Fork o projeto
+2. Crie uma branch (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add: nova feature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+---
+
+## 📞 Contato
+
+### Nutricionista
+
+**Rayssa Narcizo**
+
+- 📱 WhatsApp: [(62) 98458-6610](https://wa.me/5562984586610)
+- 📧 Email: <contato@rayssanarcizo.com.br>
+- 📸 Instagram: [@rayssanarcizo.nutri](https://instagram.com/rayssanarcizo.nutri)
+
+### Desenvolvedor
+
+**André Narcizo**
+
+- 🌐 Portfolio: [dev-andrenarcizo.netlify.app](https://dev-andrenarcizo.netlify.app)
+- 💼 GitHub: [@DevAndreNarcizo](https://github.com/DevAndreNarcizo)
+- 📧 Email: <contato@andrenarcizo.dev>
+
+---
 
 ## 📄 Licença
 
-Este projeto é proprietário e desenvolvido exclusivamente para Rayssa Narcizo.
+Este projeto é **proprietário** e foi desenvolvido exclusivamente para Rayssa Narcizo. Todos os direitos reservados.
+
+Para uso comercial ou adaptação, entre em contato com o desenvolvedor.
+
+---
+
+## 🙏 Agradecimentos
+
+- [React](https://react.dev/) - Biblioteca incrível
+- [Tailwind CSS](https://tailwindcss.com/) - Framework CSS produtivo
+- [Framer Motion](https://www.framer.com/motion/) - Animações fluidas
+- [Lucide](https://lucide.dev/) - Ícones lindos
+- [Vite](https://vitejs.dev/) - Build tool rápida
+
+---
+
+<div align="center">
+
+**Desenvolvido com 💚 por [André Narcizo](https://dev-andrenarcizo.netlify.app)**
+
+⭐ Se este projeto te ajudou, considere dar uma estrela!
+
+</div>
